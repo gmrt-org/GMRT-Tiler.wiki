@@ -77,9 +77,9 @@ Hit the a key (to append).
 Hit return a couple of times.
 
 Paste this in the Ubuntu window:
-# add LD_LIBRARY_PATH for mbsystem
+add LD_LIBRARY_PATH for mbsystem
 export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
-# set display to local
+set display to local
 DISPLAY=:0.0
 export DISPLAY
 
