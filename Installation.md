@@ -60,7 +60,7 @@ The java path with /Library/Internet.. Will cause preproc to fail. Do not use th
 
 ## Windows
 
-We are in the process of streamlining the Windows installation of this package. We strongly recommend installing on Linux or Mac at this time.
+We are in the process of streamlining the Windows installation of this package. We strongly recommend installing Mac if possible.
 
 There is no Windows-specific installation; the workaround is to run Linux in your Windows environment. If you are running Windows 10, you can run WSL -- Windows Subsystem for Linux -- rather than installing a full Linux VM
 
