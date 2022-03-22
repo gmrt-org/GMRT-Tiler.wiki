@@ -149,13 +149,13 @@ Use the down arrow to get to the bottom of the shell script that opens.
 
 On the next empty line, paste this:Y PATH=.:~/GMRTTiling/bin:$PATH
 
-Then CTRL+x to exit, Y to save modified buffer, Enter to save to .bashrc. Type: source ~/.bashrc
+Then CTRL+x to exit, Y to save modified buffer, Enter to save to .bashrc. Type: `source ~/.bashrc`
 
 to refresh the bashrc script.
 
-1.22/ Use nano to update the Config.php in the GMRTTiling/bin directory. cd ~/GMRTTiling/bin nano Config.php
+1.22/ Use nano to update the Config.php in the GMRTTiling/bin directory. `cd ~/GMRTTiling/bin nano Config.php`
 
-Edit the script to look like this (probably only need to add ‘local’ to the public static $MBSYSTEMPATH based on the version provided in the tar bundle): class Config { //PATH TO GMT bin DIRECTORY public static $GMTPATH = "/usr/local/bin/"; //PATH TO JAVA bin DIRECTORY public static $JAVAPATH = "/usr/bin/"; //PATH TO MBSYSTEM bin DIRECTORY public static $MBSYSTEMPATH = "/usr/local/bin/"; //PATH TO CRUISE TILE OUTPUT DIRECTORY public static $TILEROOT; //TILEROOT SET TO GMRTTiling tiles directory public static function init() { self::$TILEROOT = dirname(DIR)."/tiles/"; } }
+Edit the script to look like this (probably only need to add ‘local’ to the public static `$MBSYSTEMPATH based on the version provided in the tar bundle): class Config { //PATH TO GMT bin DIRECTORY public static $GMTPATH = "/usr/local/bin/"; //PATH TO JAVA bin DIRECTORY public static $JAVAPATH = "/usr/bin/"; //PATH TO MBSYSTEM bin DIRECTORY public static $MBSYSTEMPATH = "/usr/local/bin/"; //PATH TO CRUISE TILE OUTPUT DIRECTORY public static $TILEROOT; //TILEROOT SET TO GMRTTiling tiles directory public static function init() { self::$TILEROOT = dirname(DIR)."/tiles/"; } }`
 
 Config::init();
 
