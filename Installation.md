@@ -18,7 +18,7 @@ MacOS Instructions
 
 1.5/ Install xquartz: http://www.xquartz.org
 
-1.6/ Install gdal: brew install gdal
+1.6/ Install gdal: `brew install gdal`
 
 1.7/ Install MBSystem: https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1
 
