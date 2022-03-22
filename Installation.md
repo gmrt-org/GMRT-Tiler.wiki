@@ -44,7 +44,9 @@ brew update brew upgrade
 
 `;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"`
 
-1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use ‘sudo nano /etc/paths’ or ‘sudo vi /etc/paths’ to edit the /etc/paths file and add the path ferrini@MacBook-Pro TestCruise % more /etc/paths /usr/local/bin /usr/bin /bin /usr/sbin /sbin /Users/ferrini/Documents/GMRTTiling/bin
+1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use `‘sudo nano /etc/paths’` or `‘sudo vi /etc/paths’` to edit the `/etc/paths` file and add the path 
+
+`ferrini@MacBook-Pro TestCruise % more /etc/paths /usr/local/bin /usr/bin /bin /usr/sbin /sbin /Users/ferrini/Documents/GMRTTiling/bin`
 
 Setup should be complete!
 
