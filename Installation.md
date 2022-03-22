@@ -82,7 +82,7 @@ WLS vs VM: Documentation for WSL says that it isn’t meant to support GUIs. The
 
 WSL 1 vs. WSL 2: At the time of this writing, WSL 1 was fine for this use, and WS2 was not supported on all user machines anyway.
 
-1/ Installation & Setup 1.1/ Follow the directions here to enable the WSL optional feature.
+1/ Installation & Setup 1.1/ Follow the directions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable the WSL optional feature.
 
 1.2/ Download Ubuntu 18.04 LTS from the Microsoft store (260 MB). Once download completes, click Launch. If will complete the installation and then prompt you to create a new UNIX username and UNIX password. You should then get s notification that installation was successful.
 
