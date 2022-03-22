@@ -44,7 +44,7 @@ brew update brew upgrade
 
 1.7/ Make sure you’re using GMT v 5*
 
-1.8/ Download GMRTTiling-1.2.tgz bundle to your machine and uncompress it in the folder wherever you’d like it to be. (an older version:GMRTTiling-1.0.tgz is also available)
+1.8/ Download [GMRTTiling-1.2.tgz](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view?usp=sharing) bundle to your machine and uncompress it in the folder wherever you’d like it to be. (an older version:GMRTTiling-1.0.tgz is also available)
 
 1/9 If necessary update the Config.php *this should not need to be edited unless the paths are not where they are specified below. To confirm use which mbedit which java ;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
 
