@@ -175,9 +175,9 @@ Use nano to open the GMRT_preview script: nano GMRT_preview
 
 Edit the passthru statement to contain the physical location of the GeoMapApp.jar, for example change from this:
 
-passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']
+`passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']`
 
-to this: passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']
+`to this: passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']`
 
 Now go to GMRTTiling How-to to build and view your tiles!
 
