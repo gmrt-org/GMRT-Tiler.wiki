@@ -4,20 +4,6 @@ This is where we'll drop the installation instructions and links to the code
 
 
 
-## Linux
-
-Linux  Instructions
-
--> MBSystem
-
--> GMT
-
--> gdal
-
--> java 1.8
-
-
-
 ## MacOS
 
 MacOS Instructions
@@ -188,3 +174,17 @@ to this: passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruis
 
 Now go to GMRTTiling How-to to build and view your tiles!
 
+
+
+
+## Linux
+
+Linux  Instructions
+
+-> MBSystem
+
+-> GMT
+
+-> gdal
+
+-> java 1.8
