@@ -35,13 +35,9 @@ brew update brew upgrade
 1/9 If necessary update the Config.php *this should not need to be edited unless the paths are not where they are specified below. To confirm use which mbedit which java 
 
 `;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
-
 ;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"
-
 ;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"
-
 ;PATH TO tiles DIRECTORY ;DEFAULT IS GmrtTiling/tiles DIRECTORY ;Uncomment this line to set another location ;TILEROOT = "/path/to/tiles"
-
 ;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"`
 
 1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use ‘sudo nano /etc/paths’ or ‘sudo vi /etc/paths’ to edit the /etc/paths file and add the path ferrini@MacBook-Pro TestCruise % more /etc/paths /usr/local/bin /usr/bin /bin /usr/sbin /sbin /Users/ferrini/Documents/GMRTTiling/bin
