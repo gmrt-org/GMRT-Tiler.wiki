@@ -6,6 +6,17 @@ This is where we'll drop the installation instructions and links to the code
 
 ## Linux
 
+Linux  Instructions
+
+-> MBSystem
+
+-> GMT
+
+-> gdal
+
+-> java 1.8
+
+
 
 ## MacOS
 
