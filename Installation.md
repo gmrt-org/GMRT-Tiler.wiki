@@ -35,8 +35,7 @@ brew update brew upgrade
 1/9 If necessary update the Config.php *this should not need to be edited unless the paths are not where they are specified below. To confirm use which mbedit which java 
 
 `;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
-
-`;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"
+`;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"`
 
 `;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"`
 
