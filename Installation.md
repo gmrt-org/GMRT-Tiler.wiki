@@ -12,15 +12,15 @@ MacOS Instructions
 
 1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html (create a user account at Oracle and download) dhcp-40-200:Documents ferrini$ java -version java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
 
-1.3/ `Install gawk brew install gawk`
+1.3/ Install gawk:  `brew install gawk`
 
 1.4/ Install readlink brew install coreutils
 
-1.5/ Install xquartz: http://www.xquartz.org
+1.5/ Install xquartz: `http://www.xquartz.org`
 
 1.6/ Install gdal: `brew install gdal`
 
-1.7/ Install MBSystem: https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1
+1.7/ Install MBSystem: `https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1`
 
 Users of the Homebrew package manager for MacOs can upgrade to the current release using: brew upgrade mbsystem or, if MB-System is being installed using Homebrew for the first time: brew update brew tap dwcaress/mbsystem brew install otps --with-tpxo8 brew install mbsystem
 
