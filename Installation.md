@@ -20,7 +20,8 @@ MacOS Instructions
 
 1.6/ Install gdal: `brew install gdal`
 
-1.7/ Install MBSystem: `https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1`
+1.7/ Install MBSystem: 
+`https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1`
 
 Users of the Homebrew package manager for MacOs can upgrade to the current release using: brew upgrade mbsystem or, if MB-System is being installed using Homebrew for the first time: brew update brew tap dwcaress/mbsystem brew install otps --with-tpxo8 brew install mbsystem
 
