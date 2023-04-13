@@ -82,8 +82,11 @@ Check preproc.log and confirm where java is being pulled from when creating grid
 `Error: java.io.IOException: Cannot run program “/Library/Internet”: error=2, No such file or directory Should be from somewhere like this: /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home/jre/bin/java Check which versions of java are installed: /usr/libexec/java_home -V Matching Java Virtual Machines (3): 14 (x86_64) "Oracle Corporation" - "Java SE 14" /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home 1.8.321.07 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home 1.8.0_321 (x86_64) "Oracle Corporation" - "Java SE 8" /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home`
 
 The java path with `/Library/Internet` Will cause preproc to fail. Do not use this one. Make sure you’re using bash shell. Update the .bashrc and .bash_profile to insert the new paths.
-<br>.bashrc : `export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home` </br>
-<br>.bash_profile: `PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin source ~/.bashrc`</br>
+<br>.bashrc : </br>
+<br>`export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_341.jdk/Contents/Home` </br>
+<br>.bash_profile: </br>
+<br>`PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin` </br>
+<br>`source ~/.bashrc`</br>
 
 
 ## Windows
