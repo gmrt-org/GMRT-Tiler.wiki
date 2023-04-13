@@ -48,12 +48,12 @@ brew update brew upgrade
 1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use `sudo nano /etc/paths` or `sudo vi /etc/paths` to edit the `/etc/paths` file and add the path 
 
 `ferrini@MacBook-Pro TestCruise % more /etc/paths 
-/usr/local/bin 
-/usr/bin 
-/bin 
-/usr/sbin 
-/sbin 
-/Users/ferrini/Documents/GMRTTiling/bin`
+<br>/usr/local/bin</br> 
+<br>/usr/bin </br>
+<br>/bin </br>
+<br>/usr/sbin </br>
+<br>/sbin </br>
+<br>/Users/ferrini/Documents/GMRTTiling/bin`</br>
 
 Setup should be complete!
 
@@ -67,8 +67,8 @@ Check preproc.log and confirm where java is being pulled from when creating grid
 `Error: java.io.IOException: Cannot run program “/Library/Internet”: error=2, No such file or directory Should be from somewhere like this: /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home/jre/bin/java Check which versions of java are installed: /usr/libexec/java_home -V Matching Java Virtual Machines (3): 14 (x86_64) "Oracle Corporation" - "Java SE 14" /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home 1.8.321.07 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home 1.8.0_321 (x86_64) "Oracle Corporation" - "Java SE 8" /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home`
 
 The java path with `/Library/Internet` Will cause preproc to fail. Do not use this one. Make sure you’re using bash shell. Update the .bashrc and .bash_profile to insert the new paths.
-.bashrc : `export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home `
-.bash_profile: `PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin source ~/.bashrc`
+<br>.bashrc : `export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home` </br>
+<br>.bash_profile: `PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin source ~/.bashrc`</br>
 
 
 ## Windows
