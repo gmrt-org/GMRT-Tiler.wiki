@@ -9,7 +9,7 @@ This is where we'll drop the installation instructions and links to the code
 MacOS Instructions
 
 1/ Installation & Setup 
-1.1/ If not already installed, install homebrew: https://brew.sh/
+<br>1.1/ If not already installed, install homebrew: https://brew.sh/</br>
 
 1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: 
 <br>[Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) </br>
