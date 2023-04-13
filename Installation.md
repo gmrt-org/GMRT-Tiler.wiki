@@ -8,20 +8,31 @@ This is where we'll drop the installation instructions and links to the code
 
 MacOS Instructions
 
-1/ Installation & Setup 1.1/ If not already installed, install homebrew: https://brew.sh/
+1/ Installation & Setup 
+1.1/ If not already installed, install homebrew: https://brew.sh/
 
-1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: [Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) OR https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html (create a user account at Oracle and download) dhcp-40-200:Documents ferrini$ java -version java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
+1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: 
+<br>[Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) </br>
+<br>OR</br> 
+<br>`https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html`</br>
+<br>(create a user account at Oracle and download)</br>
+<br>`dhcp-40-200:Documents ferrini$ java -version`</br>
+<br>`java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)`</br>
 
-1.3/ Install gawk:  `brew install gawk`
+1.3/ Install gawk:
+<br>`brew install gawk`</br>
 
-1.4/ Install readlink brew install coreutils
+1.4/ Install readlink:
+<br>`brew install coreutils`</br>
 
-1.5/ Install xquartz: `http://www.xquartz.org`
+1.5/ Install xquartz: 
+<br>`http://www.xquartz.org`</br>
 
-1.6/ Install gdal: `brew install gdal`
+1.6/ Install gdal:
+<br>`brew install gdal`</br>
 
 1.7/ Install MBSystem: 
-`https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1`
+<br>`https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1` </br>
 
 Users of the Homebrew package manager for MacOs can upgrade to the current release using: brew upgrade mbsystem or, if MB-System is being installed using Homebrew for the first time: brew update brew tap dwcaress/mbsystem brew install otps --with-tpxo8 brew install mbsystem
 
@@ -31,7 +42,10 @@ brew update brew upgrade
 
 1.7/ Make sure you’re using GMT v 5*
 
-1.8/ Download [GMRTTiling-1.2.tgz](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view?usp=sharing) bundle to your machine and uncompress it in the folder wherever you’d like it to be. (an older version:[GMRTTiling-1.0.tgz](https://www.dropbox.com/s/zk5f804w0yss5xd/GMRTTiling1.0.tgz?dl=0) is also available)
+1.8/ Download: 
+<br>[GMRTTiling-1.2.tgz](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view?usp=sharing) bundle to your machine and uncompress it in the folder wherever you’d like it to be. </br> 
+<br>Older version(s):</br>
+<br>[GMRTTiling-1.0.tgz](https://www.dropbox.com/s/zk5f804w0yss5xd/GMRTTiling1.0.tgz?dl=0)</br>
 
 1/9 If necessary update the Config.php *this should not need to be edited unless the paths are not where they are specified below. To confirm use which mbedit which java 
 
@@ -47,13 +61,13 @@ brew update brew upgrade
 
 1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use `sudo nano /etc/paths` or `sudo vi /etc/paths` to edit the `/etc/paths` file and add the path 
 
-`ferrini@MacBook-Pro TestCruise % more /etc/paths 
-<br>/usr/local/bin</br> 
-<br>/usr/bin </br>
-<br>/bin </br>
-<br>/usr/sbin </br>
-<br>/sbin </br>
-<br>/Users/ferrini/Documents/GMRTTiling/bin`</br>
+<br>`ferrini@MacBook-Pro TestCruise % more /etc/paths`</br>
+<br>`/usr/local/bin`</br> 
+<br>`/usr/bin `</br> 
+<br>`/bin` </br> 
+<br>`/usr/sbin `</br> 
+<br>`/sbin `</br> 
+<br>`/Users/ferrini/Documents/GMRTTiling/bin`</br>
 
 Setup should be complete!
 
