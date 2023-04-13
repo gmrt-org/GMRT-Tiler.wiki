@@ -33,6 +33,9 @@ MacOS Instructions
 <br>`brew install gdal`</br>
 
 1.7/ Install MBSystem: 
+<br>**NOTE: A problem has been identified where the user is unable to get the MB-System programs that use X11/Motif/OpenGL to run successfully when using Homebrew.** [Follow this installation process in order to remedy this.](https://github.com/gmrt-org/GMRT-Tiler/wiki/Installation-Solution:-MB-System-programs-that-use-X11-Motif-OpenGL)</br>
+
+**OLD MBSystem installation process**
 <br>`https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1` </br>
 
 Users of the Homebrew package manager for MacOs can upgrade to the current release using: brew upgrade mbsystem or, if MB-System is being installed using Homebrew for the first time: brew update brew tap dwcaress/mbsystem brew install otps --with-tpxo8 brew install mbsystem
