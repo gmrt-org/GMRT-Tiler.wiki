@@ -96,133 +96,133 @@ The java path with `/Library/Internet` Will cause preproc to fail. Do not use th
 
 ## Windows
 
-We are in the process of streamlining the Windows installation of this package. We strongly recommend installing Mac if possible.
-
-There is no Windows-specific installation; the workaround is to run Linux in your Windows environment. If you are running Windows 10, you can run WSL -- Windows Subsystem for Linux -- rather than installing a full Linux VM
-
-WLS vs VM: Documentation for WSL says that it isn’t meant to support GUIs. There are freeware terminal emulators that will allow you to display and use GUIs with WSL if you are interested in doing so (ex. VcXsrv Windows X Server https://sourceforge.net/projects/vcxsrv/).
-
-WSL 1 vs. WSL 2: At the time of this writing, WSL 1 was fine for this use, and WS2 was not supported on all user machines anyway.
-
-1/ Installation & Setup 
-
-1.1/ Follow the directions [here](https://docs.microsoft.com/en-us/windows/wsl/install-win10) to enable the WSL optional feature.
-
-1.2/ Download Ubuntu 18.04 LTS from the Microsoft store (260 MB). Once download completes, click Launch. If will complete the installation and then prompt you to create a new UNIX username and UNIX password. You should then get s notification that installation was successful.
-
-1.3/ Once a prompt appears, type: sudo apt-get update sudo apt-get upgrade
-
-in order to update and upgrade the package listings for trusted repositories. Say yes if it asks about using extra space.
-
-1.4/ Go to the MBSystems Download & Install instructions and expand the directions for Prerequisite Installation, Configure Arguments and Add-ons for Ubuntu Linux (https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-9).
-
-1.5/ Open Notepad or another text editor. 1.6/ Copy the command listed there for Ubuntu Linux 18 into the text editor. Edit as necessary so that the command is one continuous line (there shouldn’t be any returns in it).
-
-1.7/ Copy and paste the edited command into your Ubuntu window and hit Enter. This will install the MB-System prerequisites (except OTPS, Oregon State Tidal Program, for MB-System. This can be installed after the fact if you want to use it).
-
-1.8/ Download the MB-Systems install from the MBARI FTP.
-
-You can try doing it from the command line: mkdir temp cd temp ftp mbsystemftp@ftp.org
-
-Or if that doesn’t work (common!):
-
-Copy ftp://mbsystemftp@ftp.mbari.org/ into a browser. No password if prompted, just hit Enter. Grab your preferred version of MB-System (at time of writing we installed MB-System-5.7.6beta26.tar.gz).
-
-1.8/ In your Ubuntu window, make a temporary directory; move the MB-System tar.gz to that directory and mount it, taking care to modify commands below with your download location (change the Users/ejhef/Downloads section appropriately) and the version of correct name of the MB-System gz you downloaded. cd cd temp mv /mnt/c/Users/ejhef/Downloads/MB-System-5.7.6beta26.tar.gz .
-
-Note: there is a space and a period after gz in the command above, it is necessary!
-
-1.9/ Unzip the install. gunzip MB-System-5.7.6beta26.tar.gz tar -xvf MB-System-5.7.6beta26.tar
-
-1.10/ Change directory to the new directory that was created during the last step. Call configure to install MB-System in /usr/local, entering your UNIX password when requested. cd MB-System-5.7.6beta26 sudo ./configure
-
-1.11/ Build and install. sudo make sudo make install
-
-1.12/ Close and reopen the Ubuntu window.
-
-1.13/ Download and install terminal emulator software (https://sourceforge.net/projects/vcxsrv/).
-
-1.14/ Launch terminal emulator (XLaunch), configure (accept defaults). Allow access if you get a Windows
-
-1.15/ Add library paths that MBS needs to run and turn on ability to use graphical displays: vi .bashrc
-
-Use the down arrow key to go down to bottom of document, use the right arrow to get to area after fi.
-
-Hit the a key (to append).
-
-Hit return a couple of times.
-
-Paste this in the Ubuntu window: add LD_LIBRARY_PATH for mbsystem export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH set display to local DISPLAY=:0.0 export DISPLAY
-
-After pasting, type: :wq
-
-to write, quit.
-
-1.16/ Close and reopen Ubuntu window. You should now be able to launch GUIs (try by typing mbedit and hitting return).
-
-1.17/ Download and install java. sudo apt-get update sudo apt-get install openjdk-8-jdk
-
-1.18/ Install PHP sudo apt-get install php sudo apt-get install php-xml
-
-1.19/ Download GMRTTiling-1.0.tgz bundle to your machine and uncompress it; location isn’t important as you’ll move it in the next step.
-
-1.20/ Move the GMRTTiling folder to your Linux environment.
-
-Open Ubuntu. Move the folder: mv [path_to_GMRTTiling] ~
-
-For example, mv /mnt/c/Users/ejhef/Desktop/GMRT_WORKSPACE/GMRTTiling ~
-
-1.21/ Use nano to edit .bashrc, adding the path to the GMRTTile folder. Refresh .bashrc.
-
-Return to your home directory if necessary (cd ~). Type: nano .bashrc
-
-Use the down arrow to get to the bottom of the shell script that opens.
-
-On the next empty line, paste this:Y PATH=.:~/GMRTTiling/bin:$PATH
-
-Then CTRL+x to exit, Y to save modified buffer, Enter to save to .bashrc. Type: `source ~/.bashrc`
-
-to refresh the bashrc script.
-
-1.22/ Use nano to update the Config.php in the GMRTTiling/bin directory. `cd ~/GMRTTiling/bin nano Config.php`
-
-Edit the script to look like this (probably only need to add ‘local’ to the public static `$MBSYSTEMPATH based on the version provided in the tar bundle): class Config { //PATH TO GMT bin DIRECTORY public static $GMTPATH = "/usr/local/bin/"; //PATH TO JAVA bin DIRECTORY public static $JAVAPATH = "/usr/bin/"; //PATH TO MBSYSTEM bin DIRECTORY public static $MBSYSTEMPATH = "/usr/local/bin/"; //PATH TO CRUISE TILE OUTPUT DIRECTORY public static $TILEROOT; //TILEROOT SET TO GMRTTiling tiles directory public static function init() { self::$TILEROOT = dirname(DIR)."/tiles/"; } }`
-
-Config::init();
-
-Then CTRL+x to exit, Y to save modified buffer, Enter to save to .Config.php.
-
-Setup should be complete! Confirm by typing “which GMRT_preproc” - it should show you the path to the script
-
-1.23/ OPTIONAL: Edit the location of the GeoMapApp.jar instance utilized by the GMRT_preview script.
-
-If you are using GMRTTiling at sea and don’t want to eat bandwidth accessing GeoMapApp online, you can request a GeoMapApp At Sea hard drive with an image of the current GMRT database. Plug this drive into the machine where you’ve installed GMRTTiling and will be using it to review data.
-
-Open Ubuntu.
-
-Access the GMRTTiling bin directory: cd ~/GMRTTiling/bin
-
-Use nano to open the GMRT_preview script: nano GMRT_preview
-
-Edit the passthru statement to contain the physical location of the GeoMapApp.jar, for example change from this:
-
-`passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']`
-
-to this: `passthru(sprintf( '%sjava -cp %s/GeoMapApp.jar haxby.db.mb.PreviewCruise file://%s %s', Config::$JAVAPATH, DIR, $gmrt->gmrtToolDir, $gmrt->gmrtProperties['pixelRes']`
-
-Now go to [GMRTTiling: How-to](https://docs.google.com/document/d/1I5P-bs9crbwCYNpA3mVXGW2t6-5Xwrd1gLu8B07X5qw/edit#heading=h.o0y2g9snku9l) to build and view your tiles!
-
-
-
-
-## Linux
-
-Linux  Instructions
-
--> MBSystem
-
--> GMT
-
--> gdal
-
--> java 1.8
+WSL can be used instead of setting up a virtual machine. The WSL installation instructions were provided by Paul Johnson.
+
+1.) Install Windows Teshoyrminal - Microsoft Store (If not already installed)
+
+2.) Install Distro with Powershell Terminal
+` 	wsl --update `
+ 	`wsl --list --online`
+ 	`wsl --install -d Ubuntu-22.04`
+ 
+3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
+` 	username: yourusername`
+ 	`password: yourpassword`
+ 
+4.) Update Ubuntu
+` 	sudo apt update`
+ 	`sudo apt upgrade`
+ 
+5.) Add the unstable branch of the ubuntu gis repository
+` 	sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable`
+ 	`sudo apt update`
+ 	`sudo apt upgrade`
+ 
+6.) Install MB-System & GMT Packages
+` 	sudo apt install build-essential`
+ 
+	`sudo apt install libtirpc-dev netcdf-bin libnetcdf-dev libgdal-dev gmt libgmt6 libgmt-dev libproj-dev libfftw3-3 libfftw3-dev libmotif-dev xfonts-75dpi xfonts-base  xfonts-100dpi libglu1-mesa-dev libopencv-dev cmake gfortran`
+ `sudo apt install libtirpc-dev \`
+  	`netcdf-bin libnetcdf-dev libgdal-dev \`
+  	`gmt libgmt6 libgmt-dev libproj-dev \`
+  	`libfftw3-3 libfftw3-dev libmotif-dev \`
+  	`xfonts-100dpi libglu1-mesa-dev \`
+  	`libopencv-dev cmake gfortran`
+
+7.) Install other useful packages   
+` 	sudo apt install gdal-bin csvkit libalgorithms1 pktools python3-csvkit python3-gdal python3-rasterio rasterio postgresql postgresql-contrib postgresql-14-ogr-fdw tcsh gmt-gshhg gmt-gshhg-full gmt-gshhg-low `
+
+ 	`sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1.2-dev unzip x11-apps imagemagick gv dos2unix xmlstarlet python3-pip csh dateutils units gpsbabel python3-babel ipython3 xml-core bpytop csh`
+
+8.) Download mbsystem and install
+` 	cd`
+ 	`wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz`
+ 	`sudo mv 5.8.2beta05.tar.gz /usr/local/src`
+ 	`cd /usr/local/src`
+ 	`sudo tar -xvzf 5.8.2beta05.tar.gz`
+ 	`cd MB-System-5.8.2beta05`
+ 	`sudo mkdir build`
+ 	`cd build`
+ 	`sudo cmake ..`
+ 	`sudo make`
+ 	`sudo make install`
+
+9.) Add info to .bashrc
+` 	cd ~`
+ 	`cp .bashrc .bashrc.bak`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`echo '# Add LD_LIBRARY_PATH for MBsystem' >> ~/.bashrc`
+ 	`echo 'export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH' >> ~/.bashrc`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`echo '# Add MBsystem to GMT' >> ~/.bashrc`
+ 	`echo 'gmt gmtset GMT_CUSTOM_LIBS /usr/local/lib/mbsystem.so' >> ~/.bashrc`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`echo '# Add some additional aliases' >> ~/.bashrc`
+ 	`echo 'alias .=ZZZpwdZZZ' >> ~/.bashrc`
+ 	`echo 'alias ..=ZZZcd ..ZZZ' >> ~/.bashrc`
+ 	`echo 'alias bin=ZZZcd ~/binZZZ' >> ~/.bashrc`
+ 	`echo 'alias cp=ZZZcp -iZZZ' >> ~/.bashrc`
+ 	`echo 'alias h=ZZZhistory | tail -20ZZZ' >> ~/.bashrc`
+ 	`echo 'alias more=ZZZlessZZZ' >> ~/.bashrc`
+ 	`echo 'alias open=ZZZdisplayZZZ' >> ~/.bashrc`
+ 	`echo 'alias sc=ZZZsource ~/.bashrcZZZ' >> ~/.bashrc`
+ 	`echo 'alias te=ZZZcode .ZZZ' >> ~/.bashrc`
+ 	`echo 'alias top=ZZZbpytopZZZ' >> ~/.bashrc`
+ 	`echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`echo '# Add additional locations to the path' >> ~/.bashrc`
+ 	`echo 'export PATH=~/bin:~/.local/bin:$PATH' >> ~/.bashrc`
+ 	`echo ' ' >> ~/.bashrc`
+ 	`sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa`
+ 	`mv /tmp/tmpaa ~/.bashrc`
+ 	`cd`
+ 	`mbdefaults -Dgv -Idisplay -V`
+ 	`mkdir bin`
+
+10.) Install Java 1.8 (NOTE - MUST INSTALL THIS VERSION)
+ 	`sudo apt-get install openjdk-8-jdk`
+
+11.) Install PIP and PHP
+ 	`sudo apt install pip`
+ 	`sudo apt install php`
+ 	`sudo apt install php-xml`
+
+12.) Download GMRT Tiler Package into `~/bin` in your WSL environment 
+Download GMRT Tiler Package 1.2
+https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view
+
+13.) Update .bashrc Path in your home directory
+ 	`cd~`
+ 	`ls -a`
+ 	`vi .bashrc`
+Scroll to bottom of .bashrc
+Make sure it says this:
+`export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH`
+
+**If not** press `i` to begin editing the .bashrc as needed 
+Once done `Esc` `:wq` to save and quit
+Restart your WSL to see changes
+
+14.) Update Java Path in GMRTTiling
+Navigate to `~/bin/GMRTTiling/bin`
+ 	`vi GmrtTiling.config`
+Update Java Path to wherever your java is. Mine is here:
+ 	`cd~`
+ 	`ls -a`
+ 	`vi .bashrc`
+
+ 	`;PATH TO JAVA bin DIRECTORY`
+ 	`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
+
+To find where yours is
+ 	`dpkg -L openjdk-8-jdk`
+
+15.) Download GeoMapApp
+In your tiles directory `~/bin/GMRTTiling/tiles` wget the updated GeoMapApp.jar
+ 	`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
+
+Test Launch GeoMapApp
+ 	`java -jar GeoMapApp.jar`
+
+(Mounting GMA@Sea Instructions to come)
