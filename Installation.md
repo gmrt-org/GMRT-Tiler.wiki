@@ -101,9 +101,9 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 1.) Install Windows Teshoyrminal - Microsoft Store (If not already installed)
 
 2.) Install Distro with Powershell Terminal
-` 	wsl --update `
- 	`wsl --list --online`
- 	`wsl --install -d Ubuntu-22.04`
+<br>` 	wsl --update `</br>
+<br> 	`wsl --list --online`</br>
+<br>	`wsl --install -d Ubuntu-22.04`</br>
  
 3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
 ` 	username: yourusername`
