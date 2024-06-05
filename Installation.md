@@ -101,104 +101,106 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 1.) Install Windows Teshoyrminal - Microsoft Store (If not already installed)
 
 2.) Install Distro with Powershell Terminal
-<br>` 	wsl --update `</br>
-<br> 	`wsl --list --online`</br>
-<br>	`wsl --install -d Ubuntu-22.04`</br>
+<br>`wsl --update `</br>
+<br>`wsl --list --online`</br>
+<br>`wsl --install -d Ubuntu-22.04`</br>
  
 3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
-` 	username: yourusername`
- 	`password: yourpassword`
+<br>`username: yourusername`
+<br>`password: yourpassword`
  
 4.) Update Ubuntu
-` 	sudo apt update`
- 	`sudo apt upgrade`
+<br>`sudo apt update`
+<br>`sudo apt upgrade`
  
 5.) Add the unstable branch of the ubuntu gis repository
-` 	sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable`
- 	`sudo apt update`
- 	`sudo apt upgrade`
+<br>`sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable`
+<br>`sudo apt update`
+<br>`sudo apt upgrade`
  
 6.) Install MB-System & GMT Packages
-` 	sudo apt install build-essential`
- 
-	`sudo apt install libtirpc-dev netcdf-bin libnetcdf-dev libgdal-dev gmt libgmt6 libgmt-dev libproj-dev libfftw3-3 libfftw3-dev libmotif-dev xfonts-75dpi xfonts-base  xfonts-100dpi libglu1-mesa-dev libopencv-dev cmake gfortran`
- `sudo apt install libtirpc-dev \`
-  	`netcdf-bin libnetcdf-dev libgdal-dev \`
-  	`gmt libgmt6 libgmt-dev libproj-dev \`
-  	`libfftw3-3 libfftw3-dev libmotif-dev \`
-  	`xfonts-100dpi libglu1-mesa-dev \`
-  	`libopencv-dev cmake gfortran`
+<br>`sudo apt install build-essential`
+
+<br>`sudo apt install libtirpc-dev netcdf-bin libnetcdf-dev libgdal-dev gmt libgmt6 libgmt-dev libproj-dev libfftw3-3 libfftw3-dev libmotif-dev xfonts-75dpi xfonts-base  xfonts-100dpi libglu1-mesa-dev libopencv-dev cmake gfortran`
+
+<br>`sudo apt install libtirpc-dev \
+  	netcdf-bin libnetcdf-dev libgdal-dev \
+  	gmt libgmt6 libgmt-dev libproj-dev \
+  	libfftw3-3 libfftw3-dev libmotif-dev \
+  	xfonts-100dpi libglu1-mesa-dev \
+  	libopencv-dev cmake gfortran` </br>
 
 7.) Install other useful packages   
-` 	sudo apt install gdal-bin csvkit libalgorithms1 pktools python3-csvkit python3-gdal python3-rasterio rasterio postgresql postgresql-contrib postgresql-14-ogr-fdw tcsh gmt-gshhg gmt-gshhg-full gmt-gshhg-low `
+<br>`sudo apt install gdal-bin csvkit libalgorithms1 pktools python3-csvkit python3-gdal python3-rasterio rasterio postgresql postgresql-contrib postgresql-14-ogr-fdw tcsh gmt-gshhg gmt-gshhg-full gmt-gshhg-low`
 
- 	`sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1.2-dev unzip x11-apps imagemagick gv dos2unix xmlstarlet python3-pip csh dateutils units gpsbabel python3-babel ipython3 xml-core bpytop csh`
+<br>`sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1.2-dev unzip x11-apps imagemagick gv dos2unix xmlstarlet python3-pip csh dateutils units gpsbabel python3-babel ipython3 xml-core bpytop csh`
 
 8.) Download mbsystem and install
-` 	cd`
- 	`wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz`
- 	`sudo mv 5.8.2beta05.tar.gz /usr/local/src`
- 	`cd /usr/local/src`
- 	`sudo tar -xvzf 5.8.2beta05.tar.gz`
- 	`cd MB-System-5.8.2beta05`
- 	`sudo mkdir build`
- 	`cd build`
- 	`sudo cmake ..`
- 	`sudo make`
- 	`sudo make install`
+<br>`cd`
+<br>`wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz`
+<br>`sudo mv 5.8.2beta05.tar.gz /usr/local/src`
+<br>`cd /usr/local/src`
+<br>`sudo tar -xvzf 5.8.2beta05.tar.gz`
+<br>`cd MB-System-5.8.2beta05`
+<br>`sudo mkdir build`
+<br>`cd build`
+<br>`sudo cmake ..`
+<br>`sudo make`
+<br>`sudo make install`
 
 9.) Add info to .bashrc
-` 	cd ~`
- 	`cp .bashrc .bashrc.bak`
- 	`echo ' ' >> ~/.bashrc`
- 	`echo '# Add LD_LIBRARY_PATH for MBsystem' >> ~/.bashrc`
- 	`echo 'export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH' >> ~/.bashrc`
- 	`echo ' ' >> ~/.bashrc`
- 	`echo '# Add MBsystem to GMT' >> ~/.bashrc`
- 	`echo 'gmt gmtset GMT_CUSTOM_LIBS /usr/local/lib/mbsystem.so' >> ~/.bashrc`
- 	`echo ' ' >> ~/.bashrc`
- 	`echo ' ' >> ~/.bashrc`
- 	`echo '# Add some additional aliases' >> ~/.bashrc`
- 	`echo 'alias .=ZZZpwdZZZ' >> ~/.bashrc`
- 	`echo 'alias ..=ZZZcd ..ZZZ' >> ~/.bashrc`
- 	`echo 'alias bin=ZZZcd ~/binZZZ' >> ~/.bashrc`
- 	`echo 'alias cp=ZZZcp -iZZZ' >> ~/.bashrc`
- 	`echo 'alias h=ZZZhistory | tail -20ZZZ' >> ~/.bashrc`
- 	`echo 'alias more=ZZZlessZZZ' >> ~/.bashrc`
- 	`echo 'alias open=ZZZdisplayZZZ' >> ~/.bashrc`
- 	`echo 'alias sc=ZZZsource ~/.bashrcZZZ' >> ~/.bashrc`
- 	`echo 'alias te=ZZZcode .ZZZ' >> ~/.bashrc`
- 	`echo 'alias top=ZZZbpytopZZZ' >> ~/.bashrc`
- 	`echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc`
- 	`echo ' ' >> ~/.bashrc`
- 	`echo '# Add additional locations to the path' >> ~/.bashrc`
- 	`echo 'export PATH=~/bin:~/.local/bin:$PATH' >> ~/.bashrc`
- 	`echo ' ' >> ~/.bashrc`
- 	`sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa`
- 	`mv /tmp/tmpaa ~/.bashrc`
- 	`cd`
- 	`mbdefaults -Dgv -Idisplay -V`
- 	`mkdir bin`
+<br>`cd ~`
+<br>`cp .bashrc .bashrc.bak`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`echo '# Add LD_LIBRARY_PATH for MBsystem' >> ~/.bashrc`
+<br>`echo 'export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH' >> ~/.bashrc`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`echo '# Add MBsystem to GMT' >> ~/.bashrc`
+<br>`echo 'gmt gmtset GMT_CUSTOM_LIBS /usr/local/lib/mbsystem.so' >> ~/.bashrc`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`echo '# Add some additional aliases' >> ~/.bashrc`
+<br>`echo 'alias .=ZZZpwdZZZ' >> ~/.bashrc`
+<br>`echo 'alias ..=ZZZcd ..ZZZ' >> ~/.bashrc`
+<br>`echo 'alias bin=ZZZcd ~/binZZZ' >> ~/.bashrc`
+<br>`echo 'alias cp=ZZZcp -iZZZ' >> ~/.bashrc`
+<br>`echo 'alias h=ZZZhistory | tail -20ZZZ' >> ~/.bashrc`
+<br>`echo 'alias more=ZZZlessZZZ' >> ~/.bashrc`
+<br>`echo 'alias open=ZZZdisplayZZZ' >> ~/.bashrc`
+<br>`echo 'alias sc=ZZZsource ~/.bashrcZZZ' >> ~/.bashrc`
+<br>`echo 'alias te=ZZZcode .ZZZ' >> ~/.bashrc`
+<br>`echo 'alias top=ZZZbpytopZZZ' >> ~/.bashrc`
+<br>`echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`echo '# Add additional locations to the path' >> ~/.bashrc`
+<br>`echo 'export PATH=~/bin:~/.local/bin:$PATH' >> ~/.bashrc`
+<br>`echo ' ' >> ~/.bashrc`
+<br>`sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa`
+<br>`mv /tmp/tmpaa ~/.bashrc`
+<br>`cd`
+<br>`mbdefaults -Dgv -Idisplay -V`
+<br>`mkdir bin`
 
 10.) Install Java 1.8 (NOTE - MUST INSTALL THIS VERSION)
- 	`sudo apt-get install openjdk-8-jdk`
+<br>`sudo apt-get install openjdk-8-jdk`
 
 11.) Install PIP and PHP
- 	`sudo apt install pip`
- 	`sudo apt install php`
- 	`sudo apt install php-xml`
+<br>`sudo apt install pip`
+<br>`sudo apt install php`
+<br>`sudo apt install php-xml`
 
 12.) Download GMRT Tiler Package into `~/bin` in your WSL environment 
-Download GMRT Tiler Package 1.2
+<br>Download GMRT Tiler Package 1.2
 https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view
 
 13.) Update .bashrc Path in your home directory
- 	`cd~`
- 	`ls -a`
- 	`vi .bashrc`
+<br>`cd~`
+<br>`ls -a`
+<br>`vi .bashrc`
+
 Scroll to bottom of .bashrc
 Make sure it says this:
-`export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH`
+<br>`export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH`
 
 **If not** press `i` to begin editing the .bashrc as needed 
 Once done `Esc` `:wq` to save and quit
@@ -206,23 +208,23 @@ Restart your WSL to see changes
 
 14.) Update Java Path in GMRTTiling
 Navigate to `~/bin/GMRTTiling/bin`
- 	`vi GmrtTiling.config`
+<br>`vi GmrtTiling.config`
 Update Java Path to wherever your java is. Mine is here:
- 	`cd~`
- 	`ls -a`
- 	`vi .bashrc`
-
- 	`;PATH TO JAVA bin DIRECTORY`
- 	`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
-
+<br>`cd~`
+<br>`ls -a`
+<br>`vi .bashrc`
+<br>
+<br>`;PATH TO JAVA bin DIRECTORY`
+<br>`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
+<br>
 To find where yours is
- 	`dpkg -L openjdk-8-jdk`
+<br>`dpkg -L openjdk-8-jdk`
 
 15.) Download GeoMapApp
 In your tiles directory `~/bin/GMRTTiling/tiles` wget the updated GeoMapApp.jar
- 	`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
+<br>`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
 
 Test Launch GeoMapApp
- 	`java -jar GeoMapApp.jar`
+<br>`java -jar GeoMapApp.jar`
 
 (Mounting GMA@Sea Instructions to come)
