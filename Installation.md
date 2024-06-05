@@ -98,7 +98,7 @@ The java path with `/Library/Internet` Will cause preproc to fail. Do not use th
 
 WSL can be used instead of setting up a virtual machine. The WSL installation instructions were provided by Paul Johnson.
 
-1.) Install Windows Teshoyrminal - Microsoft Store (If not already installed)
+1.) Install Windows Terminal - Microsoft Store (If not already installed)
 
 2.) Install Distro with Powershell Terminal
 <br>`wsl --update `</br>
