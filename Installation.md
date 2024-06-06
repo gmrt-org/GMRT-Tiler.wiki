@@ -108,7 +108,7 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>Restart your computer
 
 3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
-<br>`username: yourusername`
+<br>`username: drennon`
 <br>`password: yourpassword`
  
 4.) Update Ubuntu
@@ -186,14 +186,17 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 10.) Install Java 1.8 (NOTE - MUST INSTALL THIS VERSION)
 <br>`sudo apt-get install openjdk-8-jdk`
 
-11.) Install PIP and PHP
+11.) Install PIP and PHP and GDOWN
 <br>`sudo apt install pip`
 <br>`sudo apt install php`
 <br>`sudo apt install php-xml`
+<br>`pip install gdown`
 
-12.) Download GMRT Tiler Package into `~/bin` in your WSL environment 
-<br>Download GMRT Tiler Package 1.2
-https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view
+12.) Download GMRT Tiler Package into `~/bin` in your WSL environment either directly from GDrive or using gdown 
+<br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view)
+
+Via gdown
+`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS`
 
 13.) Update .bashrc Path in your home directory
 <br>`cd~`
