@@ -105,7 +105,7 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>`wsl --update `</br>
 <br>`wsl --list --online`</br>
 <br>`wsl --install -d Ubuntu-22.04`</br>
- 
+<br>Restart your computer
 3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
 <br>`username: yourusername`
 <br>`password: yourpassword`
