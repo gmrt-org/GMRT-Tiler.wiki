@@ -202,9 +202,8 @@ Uncompress the package
 <br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
 
 13.) Update Java Path in GMRTTiling.config
-Navigate to `~/bin/GMRTTiling/bin`
+<br>`cd ~/bin/GMRTTiling/bin`
 <br>`vi GmrtTiling.config`
-
 <br>Update Java Path to wherever your java is. Mine is here:
 <br>`;PATH TO JAVA bin DIRECTORY`
 <br>`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
