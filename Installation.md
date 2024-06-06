@@ -101,6 +101,7 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 1.) Install Windows Terminal - Microsoft Store (If not already installed)
 
 2.) Install Distro with Powershell Terminal
+<br>`wsl --install `</br>
 <br>`wsl --update `</br>
 <br>`wsl --list --online`</br>
 <br>`wsl --install -d Ubuntu-22.04`</br>
