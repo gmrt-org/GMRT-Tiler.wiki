@@ -175,7 +175,7 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>`echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc`
 <br>`echo ' ' >> ~/.bashrc`
 <br>`echo '# Add additional locations to the path' >> ~/.bashrc`
-<br>`echo 'export PATH=~/bin:~/.local/bin:$PATH' >> ~/.bashrc`
+<br>`echo 'export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH' >> ~/.bashrc`
 <br>`echo ' ' >> ~/.bashrc`
 <br>`sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa`
 <br>`mv /tmp/tmpaa ~/.bashrc`
@@ -198,20 +198,8 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 Via gdown
 `/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS`
 
-13.) Update .bashrc Path in your home directory
-<br>`cd~`
-<br>`ls -a`
-<br>`vi .bashrc`
 
-Scroll to bottom of .bashrc
-Make sure it says this:
-<br>`export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH`
-
-**If not** press `i` to begin editing the .bashrc as needed 
-Once done `Esc` `:wq` to save and quit
-Restart your WSL to see changes
-
-14.) Update Java Path in GMRTTiling
+13.) Update Java Path in GMRTTiling
 Navigate to `~/bin/GMRTTiling/bin`
 <br>`vi GmrtTiling.config`
 Update Java Path to wherever your java is. Mine is here:
@@ -225,7 +213,7 @@ Update Java Path to wherever your java is. Mine is here:
 To find where yours is
 <br>`dpkg -L openjdk-8-jdk`
 
-15.) Download GeoMapApp
+14.) Download GeoMapApp
 In your tiles directory `~/bin/GMRTTiling/tiles` wget the updated GeoMapApp.jar
 <br>`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
 
