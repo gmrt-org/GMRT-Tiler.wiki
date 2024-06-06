@@ -211,6 +211,9 @@ Uncompress the package
 To find where yours is
 <br>`dpkg -L openjdk-8-jdk`
 
+<br> If you are having permissions issues, appending sudo to the beginning of your command
+<br>`sudo chmod +x 777 GmrtTiling.conf`
+
 14.) Download GeoMapApp
 In your tiles directory `~/bin/GMRTTiling/tiles` wget the updated GeoMapApp.jar
 <br>`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
