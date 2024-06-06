@@ -192,21 +192,20 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>`sudo apt install php-xml`
 <br>`pip install gdown`
 
-12.) Download GMRT Tiler Package into `~/bin` in your WSL environment either directly from GDrive or using gdown 
+12.) Download GMRT Tiler Package into `~/bin` in your WSL environment either directly from GDrive or using gdown and unzip
 <br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view)
 
-Via gdown
-`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS`
+<br>Via gdown
+<br>`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS`
 
+<br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
 
-13.) Update Java Path in GMRTTiling
+13.) Update Java Path in GMRTTiling.config
 Navigate to `~/bin/GMRTTiling/bin`
 <br>`vi GmrtTiling.config`
-Update Java Path to wherever your java is. Mine is here:
-<br>`cd~`
-<br>`ls -a`
-<br>`vi .bashrc`
-<br>
+
+<br>Update Java Path to wherever your java is. Mine is here:
+
 <br>`;PATH TO JAVA bin DIRECTORY`
 <br>`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
 <br>
