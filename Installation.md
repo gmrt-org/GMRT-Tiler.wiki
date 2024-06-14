@@ -216,7 +216,7 @@ To find where yours is
 <br>`sudo chmod +x 777 GmrtTiling.conf`
 
 14.) Download GeoMapApp
-In your tiles directory `~/bin/GMRTTiling/tiles` wget the updated GeoMapApp.jar
+Where ever you would prefer, I have mine in my home directory `cd` wget the updated GeoMapApp.jar
 <br>`wget https://app.geomapapp.org/MapApp/GeoMapApp.jar`
 
 Test Launch GeoMapApp
