@@ -207,7 +207,7 @@ Uncompress the package
 <br>`vi GmrtTiling.config`
 <br>Update Java Path to wherever your java is. Mine is here:
 <br>`;PATH TO JAVA bin DIRECTORY`
-<br>`JAVAPATH = "/usr/lib/jvm/java-1.8.0-openjdk-amd64/bin"`
+<br>`JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n"`
 <br>
 To find where yours is
 <br>`dpkg -L openjdk-8-jdk`
