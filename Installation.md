@@ -48,7 +48,7 @@ brew update brew upgrade
 
 1.8/ 1.8/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. 
 <br>**Note:** GMRTTiling-1.2 or older will need an updated GeoMapApp.jar file: [Download Here](https://www.geomapapp.org/UnixInstall.html)</br>
-<br>[GMRTTiling-1.2.tgz](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view?usp=sharing)</br> 
+<br>[GMRTTiling-1.2.tgz](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing)</br> 
 
 <br>Older version(s):</br>
 <br>[GMRTTiling-1.0.tgz](https://www.dropbox.com/s/zk5f804w0yss5xd/GMRTTiling1.0.tgz?dl=0)</br>
