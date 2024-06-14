@@ -197,6 +197,7 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 
 <br>Via gdown
 <br>`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=13CHoGdh0bwczsApeor0oegwH5uYzLIcq`
+<br>NOTE: My gdown command was not in my paths so I found it by entering the command `which gdown` and using that path
 
 Uncompress the package
 <br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
