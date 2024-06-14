@@ -193,10 +193,10 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>`pip install gdown`
 
 12.) Download GMRT Tiler Package into `~/bin` in your WSL environment either directly from GDrive or using gdown and unzip
-<br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS/view)
+<br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/1XelPK-S3S9DjnW3bxYKFzGiR2AXcuLLZ/view)
 
 <br>Via gdown
-<br>`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1L52OQbDbKkuy3Ef_JJ3GS2gav7CB0EmS`
+<br>`/home/drennon/.local/bin/gdown https://drive.google.com/uc?id=1XelPK-S3S9DjnW3bxYKFzGiR2AXcuLLZ`
 
 Uncompress the package
 <br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
