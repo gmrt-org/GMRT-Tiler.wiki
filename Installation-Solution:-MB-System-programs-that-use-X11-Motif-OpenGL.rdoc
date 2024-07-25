@@ -15,6 +15,8 @@
 <br>   https://www.macports.org/install.php
 <br>#
 <br> After MacPorts installation, first make sure the default port packages are current by running selfupdate and then install the MB-System prerequisites. GGC12 is required for compiling the OTPS fortran code since it provides gfortran. However, no symlink to gfortran is created by GCC, and must be done manually. Also, no symlink to GMT exists and must be created too.
+If you get a warning of 'port command not found', update your Paths by executing: export PATH=$PATH:/opt/local/bin
+
   sudo port -v selfupdate
   sudo port install gmt6 proj6 fftw-3 xorg mesa libGLU openmotif gcc12
   sudo ln -s /opt/local/bin/gfortran-mp-12 /opt/local/bin/gfortran
