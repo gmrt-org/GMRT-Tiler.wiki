@@ -14,9 +14,8 @@ MacOS Instructions
 
 1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: 
 <br>[Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) </br>
-<br>OR</br> 
-<br>`https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html`</br>
-<br>(create a user account at Oracle and download)</br>
+
+Checking the Jave Version
 <br>`dhcp-40-200:Documents ferrini$ java -version`</br>
 <br>`java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)`</br>
 
