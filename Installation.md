@@ -6,92 +6,160 @@ This is where we'll drop the installation instructions and links to the code
 
 ## MacOS
 
-MacOS Instructions
+MacOS Instructions Installation & Setup 
 
-1/ Installation & Setup 
 
-<br>1.1/ If not already installed, install homebrew: https://brew.sh/</br>
+1/ Install MacPorts: https://www.macports.org/install.php</br>
 
-1.2/ Check to see what version of Java is installed. _**You need java version 1.8**_: 
-<br>[Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) </br>
+2/ Check to see what version of Java is installed. _**You need java version 1.8**_: [Drive Download Link](https://drive.google.com/file/d/1y3YMH36D922_tv3RIE6rVe9yUoek15By/view?usp=sharing) 
 
-Checking the Jave Version
-<br>`dhcp-40-200:Documents ferrini$ java -version`</br>
-<br>`java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)`</br>
+> Checking the Java Version In Terminal
+> <br>`dhcp-40-200:Documents ferrini$ java -version`</br>
+> <br>`java version "1.8.0_201" Java(TM) SE Runtime Environment (build 1.8.0_201-b09) Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)`</br>
 
-1.3/ Install gawk:
-<br>`brew install gawk`</br>
+3/ Install xquartz: 
+http://www.xquartz.org
 
-1.4/ Install readlink:
-<br>`brew install coreutils`</br>
+4/ [Download and unzip the most recent MBSystem Release](https://github.com/dwcaress/MB-System/releases)
 
-1.5/ Install xquartz: 
-<br>`http://www.xquartz.org`</br>
+## In Terminal 
 
-1.6/ Install gdal:
-<br>`brew install gdal`</br>
+5/ Install gawk:
+<br>`sudo port install gawk`</br>
 
-1.7/ Install MBSystem: 
-<br>**NOTE: A problem has been identified where the user is unable to get the MB-System programs that use X11/Motif/OpenGL to run successfully when using Homebrew.** [Follow this installation process in order to remedy this.](https://github.com/gmrt-org/GMRT-Tiler/wiki/Installation-Solution:-MB-System-programs-that-use-X11-Motif-OpenGL)</br>
+6/ Install readlink:
+<br>`sudo port install coreutils`</br>
 
-**OLD MBSystem installation process**
-<br>`https://www.mbari.org/products/research-software/mb-system/how-to-download-and-install-mb-system/#toggle-id-1` </br>
+7/ Install gdal:
+<br>`sudo port install gdal`</br>
 
-Users of the Homebrew package manager for MacOs can upgrade to the current release using: brew upgrade mbsystem or, if MB-System is being installed using Homebrew for the first time: brew update brew tap dwcaress/mbsystem brew install otps --with-tpxo8 brew install mbsystem
+8/ Install php:
+<br>`sudo port install php`</br>
 
-To update mbsystem use these commands
+<br>**9/ Installing MBSystem Prerequisites**
 
-brew update brew upgrade
+9.1/ Update and install prerequisites 
+```
+  sudo port -v selfupdate
+  sudo port install gmt6 fftw-3 mesa libGLU openmotif xorg opencv4 pkgconfig
+```
+9.2/ List python packages and install the most recent one, here it was python312
+```
+  port select --list python
+     python27
+     python311
+     python312
+  sudo port install python312
+  sudo port select --set python python312
+  sudo port select --set python3 python312
+```
+9.3/ Install the most recent Python imaging library Pillow
+<br>` sudo port install py312-Pillow`
 
-1.7/ Make sure you’re using GMT v 5*
+<br>**10/ Installing MBSystem**
 
-1.8/ 1.8/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. 
-<br>**Note:** GMRTTiling-1.2 or older will need an updated GeoMapApp.jar file: [Download Here](https://www.geomapapp.org/UnixInstall.html)</br>
-<br>[GMRTTiling-1.2.tgz](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing)</br> 
+10.1/ Move the MB-System Package. Note, our package is called MB-System-5.8.2beta08, yours may be a different version.
+```
+   cd ~/usr/local/src
+   sudo mv ~/Downloads/MB-System-5.8.2beta08 .
+   cd MB-System-5.8.2beta08
+```
+10.2/ Execute Cmake Build System in your MB-System directory
+```
+   mkdir build
+   cd build
+   cmake ..
+   sudo make
+   sudo make install
+```
+IF this doesn't work for you, follow the instructions on the MBARI MBSystem webpage, [here](https://www.mbari.org/technology/mb-system/installation/#:~:text=Option%202%3A%20**Autotools%20Build%20System**).
 
-<br>Older version(s):</br>
-<br>[GMRTTiling-1.0.tgz](https://www.dropbox.com/s/zk5f804w0yss5xd/GMRTTiling1.0.tgz?dl=0)</br>
+10.3/ Finally make and install MBSystem
+```  
+   sudo make
+   sudo make install
+```
+***
 
-1/9 If necessary update the Config.php *this should not need to be edited unless the paths are not where they are specified below. To confirm use which mbedit which java 
 
-`;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"`
+11/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. We usually recommend moving it to your home directory e.g. "Users/username"
 
-`;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"`
+> If necessary update the Config.php. This should not need to be edited unless the paths are not where they are specified below. To confirm use `which java `
+> ```
+> ;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
+> ;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"
+> ;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"
+> ;PATH TO tiles DIRECTORY ;DEFAULT IS GmrtTiling/tiles DIRECTORY ;Uncomment this line to set another location ;TILEROOT = "/path/to/tiles"
+> ;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"
+>```
 
-`;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"`
+<br>**12/Setting Paths**
 
-`;PATH TO tiles DIRECTORY ;DEFAULT IS GmrtTiling/tiles DIRECTORY ;Uncomment this line to set another location ;TILEROOT = "/path/to/tiles"`
+<br> 12.1/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use `sudo vi /etc/paths` to edit the `/etc/paths` file and add the path 
+<br>`sudo vi /etc/paths`
 
-`;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"`
+> Using vi: Press the `i` key to insert, `esc` key to exit insert, and `:wq` to save and quit out of vi
 
-1.10/ Make sure the path to the GMRTTool/bin folder is in your path E.g. use `sudo nano /etc/paths` or `sudo vi /etc/paths` to edit the `/etc/paths` file and add the path 
+Your paths should look like this with the `/Users/username/GMRTTiling` replaced with the location of your GMRTTiling package
+```
+/usr/local/bin 
+/usr/bin
+/bin
+/usr/sbin 
+/sbin 
+/Users/username/GMRTTiling/bin
+```
+<br>12.2/ Set up your `.bashrc` and `.bash_profile` files with the correct paths by executing the following
+```
+echo 'export PATH=~/bin:~/GMRTTiling/bin:~/.local/bin:$PATH' >> ~/.bashrc
+echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_341.jdk/Contents/Home' >> ~/.bashrc
+echo 'PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin' >> ~/.bash_profile
+echo 'source ~/.bashrc' >> ~/.bash_profile
+```
+13/ Install homebrew and php
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-<br>`ferrini@MacBook-Pro TestCruise % more /etc/paths`</br>
-<br>`/usr/local/bin`</br> 
-<br>`/usr/bin `</br> 
-<br>`/bin` </br> 
-<br>`/usr/sbin `</br> 
-<br>`/sbin `</br> 
-<br>`/Users/ferrini/Documents/GMRTTiling/bin`</br>
-
-Setup should be complete!
+brew install php
+```
+## Setup should be complete!
 
 For detailed instructions on how to execute the code, see: [GMRTTiling: How-to](https://docs.google.com/document/d/1I5P-bs9crbwCYNpA3mVXGW2t6-5Xwrd1gLu8B07X5qw/edit#heading=h.o0y2g9snku9l)
 
-**Troubleshooting:**
+## **Troubleshooting:**
 
-GMRT_preproc issues: Java error: Confirm the version of java you’re using. `($ java -version)`. Should be version 1.8 as noted above.
+**GMRT_preproc issues:**
+
+**Can not fine GMRT_preproc error:** Confirm you are in bash
+```
+username@MacBook-Pro TestCruise % bash
+bash-3.2$ 
+```
+Run `php -v`
+```
+bash-3.2$ php -v
+PHP 8.3.7 (cli) (built: May  7 2024 16:35:26) (NTS)
+Copyright (c) The PHP Group
+Zend Engine v4.3.7, Copyright (c) Zend Technologies
+    with Zend OPcache v8.3.7, Copyright (c), by Zend Technologies
+```
+If instead of the above you get `Segmentation Fault`, your php is not installed in the proper location.
+
+<br>**Java error:** Confirm the version of java you’re using. `($ java -version)`. Should be version 1.8 as noted above.
 Check preproc.log and confirm where java is being pulled from when creating grids.
 
-`Error: java.io.IOException: Cannot run program “/Library/Internet”: error=2, No such file or directory Should be from somewhere like this: /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home/jre/bin/java Check which versions of java are installed: /usr/libexec/java_home -V Matching Java Virtual Machines (3): 14 (x86_64) "Oracle Corporation" - "Java SE 14" /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home 1.8.321.07 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home 1.8.0_321 (x86_64) "Oracle Corporation" - "Java SE 8" /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home`
+```
+Error: java.io.IOException: Cannot run program “/Library/Internet”: error=2, No such file or directory Should be from somewhere like this: /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home/jre/bin/java Check which versions of java are installed: /usr/libexec/java_home -V Matching Java Virtual Machines (3): 14 (x86_64) "Oracle Corporation" - "Java SE 14" /Library/Java/JavaVirtualMachines/jdk-14.jdk/Contents/Home 1.8.321.07 (x86_64) "Oracle Corporation" - "Java" /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home 1.8.0_321 (x86_64) "Oracle Corporation" - "Java SE 8" /Library/Java/JavaVirtualMachines/jdk1.8.0_321.jdk/Contents/Home
+```
 
-The java path with `/Library/Internet` Will cause preproc to fail. Do not use this one. Make sure you’re using bash shell. Update the .bashrc and .bash_profile to insert the new paths.
-<br>.bashrc : </br>
-<br>`export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_341.jdk/Contents/Home` </br>
-<br>.bash_profile: </br>
-<br>`PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin` </br>
-<br>`source ~/.bashrc`</br>
+The java path with `/Library/Internet` Will cause preproc to fail. Do not use this one. Make sure you’re using bash shell (enter `bash` into terminal window). Update the .bashrc and .bash_profile to insert the new paths.
 
+```
+echo 'export PATH=~/bin:~/GMRTTiling/bin:~/.local/bin:$PATH' >> ~/.bashrc
+echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_341.jdk/Contents/Home' >> ~/.bashrc
+echo 'PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin' >> ~/.bash_profile
+echo 'source ~/.bashrc' >> ~/.bash_profile
+```
 
 ## Windows
 
