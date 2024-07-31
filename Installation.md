@@ -36,6 +36,9 @@ http://www.xquartz.org
 8/ Install php:
 <br>`sudo port install php`</br>
 
+
+***
+
 <br>**9/ Installing MBSystem Prerequisites**
 
 9.1/ Update and install prerequisites 
@@ -81,7 +84,7 @@ IF this doesn't work for you, follow the instructions on the MBARI MBSystem webp
 ```
 ***
 
-
+<br>**Installing the GMRTTiling Package**
 11/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. We usually recommend moving it to your home directory e.g. "Users/username"
 
 > If necessary update the Config.php. This should not need to be edited unless the paths are not where they are specified below. To confirm use `which java `
