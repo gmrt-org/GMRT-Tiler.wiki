@@ -173,10 +173,12 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 1.) Install Windows Terminal - Microsoft Store (If not already installed)
 
 2.) Install Distro with Powershell Terminal
-<br>`wsl --install `</br>
-<br>`wsl --update `</br>
-<br>`wsl --list --online`</br>
-<br>`wsl --install -d Ubuntu-22.04`</br>
+```
+wsl --install 
+wsl --update 
+wsl --list --online
+wsl --install -d Ubuntu-22.04
+```
 <br>Restart your computer
 
 3.) Startup Terminal (might need to select Ubuntu 20.04 LTS as it will default to Powershell)
@@ -184,85 +186,105 @@ WSL can be used instead of setting up a virtual machine. The WSL installation in
 <br>`password: yourpassword`
  
 4.) Update Ubuntu
-<br>`sudo apt update`
-<br>`sudo apt upgrade`
- 
+```
+sudo apt update
+sudo apt upgrade
+```
+
 5.) Add the unstable branch of the ubuntu gis repository
-<br>`sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable`
-<br>`sudo apt update`
-<br>`sudo apt upgrade`
+```
+sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable
+sudo apt update
+sudo apt upgrade
+```
  
 6.) Install MB-System & GMT Packages
-<br>`sudo apt install build-essential`
 
-<br>`sudo apt install libtirpc-dev netcdf-bin libnetcdf-dev libgdal-dev gmt libgmt6 libgmt-dev libproj-dev libfftw3-3 libfftw3-dev libmotif-dev xfonts-75dpi xfonts-base  xfonts-100dpi libglu1-mesa-dev libopencv-dev cmake gfortran`
+```sudo apt install build-essential
+```
 
-<br>`sudo apt install libtirpc-dev \
+```
+sudo apt install libtirpc-dev netcdf-bin libnetcdf-dev libgdal-dev gmt libgmt6 libgmt-dev libproj-dev libfftw3-3 libfftw3-dev libmotif-dev xfonts-75dpi xfonts-base  xfonts-100dpi libglu1-mesa-dev libopencv-dev cmake gfortran
+```
+```
+sudo apt install libtirpc-dev \
   	netcdf-bin libnetcdf-dev libgdal-dev \
   	gmt libgmt6 libgmt-dev libproj-dev \
   	libfftw3-3 libfftw3-dev libmotif-dev \
   	xfonts-100dpi libglu1-mesa-dev \
-  	libopencv-dev cmake gfortran` </br>
+  	libopencv-dev cmake gfortran`
+```
 
 7.) Install other useful packages   
-<br>`sudo apt install gdal-bin csvkit libalgorithms1 pktools python3-csvkit python3-gdal python3-rasterio rasterio postgresql postgresql-contrib postgresql-14-ogr-fdw tcsh gmt-gshhg gmt-gshhg-full gmt-gshhg-low`
+```
+sudo apt install gdal-bin csvkit libalgorithms1 pktools python3-csvkit python3-gdal python3-rasterio rasterio postgresql postgresql-contrib postgresql-14-ogr-fdw tcsh gmt-gshhg gmt-gshhg-full gmt-gshhg-low
+```
 
-<br>`sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1.2-dev unzip x11-apps imagemagick gv dos2unix xmlstarlet python3-pip csh dateutils units gpsbabel python3-babel ipython3 xml-core bpytop csh`
+
+```
+sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1.2-dev unzip x11-apps imagemagick gv dos2unix xmlstarlet python3-pip csh dateutils units gpsbabel python3-babel ipython3 xml-core bpytop csh
+```
 
 8.) Download mbsystem and install
-<br>`cd`
-<br>`wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz`
-<br>`sudo mv 5.8.2beta05.tar.gz /usr/local/src`
-<br>`cd /usr/local/src`
-<br>`sudo tar -xvzf 5.8.2beta05.tar.gz`
-<br>`cd MB-System-5.8.2beta05`
-<br>`sudo mkdir build`
-<br>`cd build`
-<br>`sudo cmake ..`
-<br>`sudo make`
-<br>`sudo make install`
+```
+cd
+wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz
+sudo mv 5.8.2beta05.tar.gz /usr/local/src
+cd /usr/local/src
+sudo tar -xvzf 5.8.2beta05.tar.gz
+cd MB-System-5.8.2beta05
+sudo mkdir build
+cd build
+sudo cmake ..
+sudo make
+sudo make install
+```
 
 9.) Add info to .bashrc
-<br>`cd ~`
-<br>`cp .bashrc .bashrc.bak`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`echo '# Add LD_LIBRARY_PATH for MBsystem' >> ~/.bashrc`
-<br>`echo 'export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH' >> ~/.bashrc`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`echo '# Add MBsystem to GMT' >> ~/.bashrc`
-<br>`echo 'gmt gmtset GMT_CUSTOM_LIBS /usr/local/lib/mbsystem.so' >> ~/.bashrc`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`echo '# Add some additional aliases' >> ~/.bashrc`
-<br>`echo 'alias .=ZZZpwdZZZ' >> ~/.bashrc`
-<br>`echo 'alias ..=ZZZcd ..ZZZ' >> ~/.bashrc`
-<br>`echo 'alias bin=ZZZcd ~/binZZZ' >> ~/.bashrc`
-<br>`echo 'alias cp=ZZZcp -iZZZ' >> ~/.bashrc`
-<br>`echo 'alias h=ZZZhistory | tail -20ZZZ' >> ~/.bashrc`
-<br>`echo 'alias more=ZZZlessZZZ' >> ~/.bashrc`
-<br>`echo 'alias open=ZZZdisplayZZZ' >> ~/.bashrc`
-<br>`echo 'alias sc=ZZZsource ~/.bashrcZZZ' >> ~/.bashrc`
-<br>`echo 'alias te=ZZZcode .ZZZ' >> ~/.bashrc`
-<br>`echo 'alias top=ZZZbpytopZZZ' >> ~/.bashrc`
-<br>`echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`echo '# Add additional locations to the path' >> ~/.bashrc`
-<br>`echo 'export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH' >> ~/.bashrc`
-<br>`echo ' ' >> ~/.bashrc`
-<br>`sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa`
-<br>`mv /tmp/tmpaa ~/.bashrc`
-<br>`cd`
-<br>`mbdefaults -Dgv -Idisplay -V`
-<br>`mkdir bin`
+```
+cd ~
+cp .bashrc .bashrc.bak
+echo ' ' >> ~/.bashrc
+echo '# Add LD_LIBRARY_PATH for MBsystem' >> ~/.bashrc
+echo 'export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH' >> ~/.bashrc
+echo ' ' >> ~/.bashrc
+echo '# Add MBsystem to GMT' >> ~/.bashrc
+echo 'gmt gmtset GMT_CUSTOM_LIBS /usr/local/lib/mbsystem.so' >> ~/.bashrc
+echo ' ' >> ~/.bashrc
+echo ' ' >> ~/.bashrc
+echo '# Add some additional aliases' >> ~/.bashrc
+echo 'alias .=ZZZpwdZZZ' >> ~/.bashrc
+echo 'alias ..=ZZZcd ..ZZZ' >> ~/.bashrc
+echo 'alias bin=ZZZcd ~/binZZZ' >> ~/.bashrc
+echo 'alias cp=ZZZcp -iZZZ' >> ~/.bashrc
+echo 'alias h=ZZZhistory | tail -20ZZZ' >> ~/.bashrc
+echo 'alias more=ZZZlessZZZ' >> ~/.bashrc
+echo 'alias open=ZZZdisplayZZZ' >> ~/.bashrc
+echo 'alias sc=ZZZsource ~/.bashrcZZZ' >> ~/.bashrc
+echo 'alias te=ZZZcode .ZZZ' >> ~/.bashrc
+echo 'alias top=ZZZbpytopZZZ' >> ~/.bashrc
+echo 'alias x=ZZZchmod u+xZZZ' >> ~/.bashrc
+echo ' ' >> ~/.bashrc
+echo '# Add additional locations to the path' >> ~/.bashrc
+echo 'export PATH=~/bin:~/bin/GMRTTiling/bin:~/.local/bin:$PATH' >> ~/.bashrc
+echo ' ' >> ~/.bashrc
+sed "s/ZZZ/\'/g" ~/.bashrc > /tmp/tmpaa
+mv /tmp/tmpaa ~/.bashrc
+cd
+mbdefaults -Dgv -Idisplay -V
+mkdir bin
+```
 
 10.) Install Java 1.8 (NOTE - MUST INSTALL THIS VERSION)
 <br>`sudo apt-get install openjdk-8-jdk`
 
 11.) Install PIP and PHP and GDOWN
-<br>`sudo apt install pip`
-<br>`sudo apt install php`
-<br>`sudo apt install php-xml`
-<br>`pip install gdown`
+```
+sudo apt install pip
+sudo apt install php
+sudo apt install php-xml
+pip install gdown
+```
 
 12.) Download GMRT Tiler Package into `~/bin` in your WSL environment either directly from GDrive or using gdown and unzip
 <br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing)
@@ -275,12 +297,15 @@ Uncompress the package
 <br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
 
 13.) Update Java Path in GMRTTiling.config
-<br>`cd ~/bin/GMRTTiling/bin`
-<br>`vi GmrtTiling.config`
+```
+cd ~/bin/GMRTTiling/bin
+vi GmrtTiling.config
+```
 <br>Update Java Path to wherever your java is. Mine is here:
-<br>`;PATH TO JAVA bin DIRECTORY`
-<br>`JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n"`
-<br>
+```
+;PATH TO JAVA bin DIRECTORY
+JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n"
+```
 To find where yours is
 <br>`dpkg -L openjdk-8-jdk`
 
