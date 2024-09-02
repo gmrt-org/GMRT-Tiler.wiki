@@ -227,12 +227,10 @@ sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1
 
 8.) Download mbsystem and install
 ```
-cd
-wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta05.tar.gz
-sudo mv 5.8.2beta05.tar.gz /usr/local/src
-cd /usr/local/src
-sudo tar -xvzf 5.8.2beta05.tar.gz
-cd MB-System-5.8.2beta05
+cd cd /usr/local/src
+wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta13.tar.gz
+sudo tar -xvzf MB-System-5.8.2beta13.tar.gz
+cd MB-System-5.8.2beta13
 sudo mkdir build
 cd build
 sudo cmake ..
