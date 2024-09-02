@@ -304,7 +304,7 @@ vi GmrtTiling.config
 <br>Update Java Path to wherever your java is. Mine is here:
 ```
 ;PATH TO JAVA bin DIRECTORY
-JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n"
+JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n/bin"
 ```
 To find where yours is
 <br>`dpkg -L openjdk-8-jdk`
