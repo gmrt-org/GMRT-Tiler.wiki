@@ -24,6 +24,9 @@ http://www.xquartz.org
 
 ## In Terminal 
 
+Update macports
+<br>`sudo port -v selfupdate`</br>
+
 5/ Install gawk:
 <br>`sudo port install gawk`</br>
 
@@ -43,7 +46,6 @@ http://www.xquartz.org
 
 9.1/ Update and install prerequisites 
 ```
-  sudo port -v selfupdate
   sudo port install gmt6 fftw-3 mesa libGLU openmotif xorg opencv4 pkgconfig
 ```
 9.2/ List python packages and install the most recent one, here it was python312
