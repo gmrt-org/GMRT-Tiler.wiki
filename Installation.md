@@ -88,6 +88,9 @@ IF this doesn't work for you, follow the instructions on the MBARI MBSystem webp
 
 <br>**Installing the GMRT-Tiler Package**
 
+Type bash into your terminal window and press enter
+`bash`
+
 <br>11/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. We usually recommend moving it to your home directory e.g. "Users/username"
 <br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing) 
 
@@ -120,7 +123,8 @@ echo 'source ~/.bashrc' >> ~/.bash_profile
 
 brew install php
 ```
-## Setup should be complete!
+
+## Setup should be complete! RESTART Terminal
 
 For detailed instructions on how to execute the code, see: [GMRTTiling: How-to](https://docs.google.com/document/d/1I5P-bs9crbwCYNpA3mVXGW2t6-5Xwrd1gLu8B07X5qw/edit#heading=h.o0y2g9snku9l)
 
