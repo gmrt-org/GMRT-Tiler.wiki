@@ -89,16 +89,7 @@ IF this doesn't work for you, follow the instructions on the MBARI MBSystem webp
 <br>**Installing the GMRT-Tiler Package**
 
 <br>11/ Download GMRTTiling Bundle to your machine and uncompress in a known location which will serve as your working directory. We usually recommend moving it to your home directory e.g. "Users/username"
-<br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing)
-
-> If necessary update the Config.php. This should not need to be edited unless the paths are not where they are specified below. To confirm use `which java `
-> ```
-> ;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
-> ;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"
-> ;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"
-> ;PATH TO tiles DIRECTORY ;DEFAULT IS GmrtTiling/tiles DIRECTORY ;Uncomment this line to set another location ;TILEROOT = "/path/to/tiles"
-> ;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"
->```
+<br>[Download GMRT Tiler Package via Google Drive](https://drive.google.com/file/d/13CHoGdh0bwczsApeor0oegwH5uYzLIcq/view?usp=sharing) 
 
 <br>**12/Setting Paths**
 
@@ -167,6 +158,15 @@ echo 'export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_341.jdk/Conten
 echo 'PATH=$PATH:$HOME/.local/bin:$HOME/bin:$JAVA_HOME/bin' >> ~/.bash_profile
 echo 'source ~/.bashrc' >> ~/.bash_profile
 ```
+
+> If necessary update the Config.php. Open the Config.php file to do this, but this should not need to be edited unless the paths are not where they are specified below. As an example to confirm use `which java `
+> ```
+> ;PATH TO GMT bin DIRECTORY GMTPATH = "/usr/bin"
+> ;PATH TO JAVA bin DIRECTORY JAVAPATH = "/usr/bin"
+> ;PATH TO MBSYSTEM bin DIRECTORY MBSYSTEMPATH = "/usr/local/bin"
+> ;PATH TO tiles DIRECTORY ;DEFAULT IS GmrtTiling/tiles DIRECTORY ;Uncomment this line to set another location ;TILEROOT = "/path/to/tiles"
+> ;PATH TO GeoMapApp JAR FILE ;DEFAULT IS GeoMappApp.jar PACKAGED WITH GmrtTiling ;Uncomment this line to set another GeoMapApp.jar ;GMAPATH = "/path/to/GeoMapApp.jar"
+>```
 
 ## Windows
 
