@@ -234,7 +234,7 @@ sudo apt install libx11-dev xorg-dev libmotif-common libsdl1.2-dev libsdl-image1
 8.) Download mbsystem and install
 ```
 cd /usr/local/src
-wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta13.tar.gz
+sudo wget --no-check-certificate https://github.com/dwcaress/MB-System/archive/refs/tags/5.8.2beta13.tar.gz
 sudo tar -xvzf MB-System-5.8.2beta13.tar.gz
 cd MB-System-5.8.2beta13
 sudo mkdir build
@@ -300,19 +300,19 @@ pip install gdown
 Uncompress the package
 <br>`sudo tar -xvzf GMRTTiling_1.2.tgz`
 
-13.) Update Java Path in GMRTTiling.config
+13.) Update Java Path in GMRTTiling.conf
 ```
 cd ~/bin/GMRTTiling/bin
-vi GmrtTiling.config
+vi GmrtTiling.conf
 ```
-<br>Update Java Path to wherever your java is. Mine is here:
+<br>Double check where you Java package is
+<br>`dpkg -L openjdk-8-jdk`
+And update Java Path to wherever your java is. Mine is here:
 ```
 ;PATH TO JAVA bin DIRECTORY
 JAVAPATH = "/usr/lib/jvm/java-8-openjdk-amd64n/bin"
 ```
-To find where yours is
-<br>`dpkg -L openjdk-8-jdk`
-
+<br> Type :wq to save your changes and quit out of vi
 <br> If you are having permissions issues, appending sudo to the beginning of your command
 <br>`sudo chmod +x 777 GmrtTiling.conf`
 
