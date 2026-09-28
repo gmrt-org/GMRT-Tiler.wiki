@@ -146,7 +146,8 @@ orig/0014_20160706_053148_Armstrong.gsf.par
 orig/0014_20160706_053148_Armstrong.gsf.resf
 ```    
 
-4. Tile Visualization
+## 4. Tile Download
+
 Now that we know our command has created the necessary files - we want to pull the tiles it created. First you will need to determine a location on your local device that you want to output the files to. Create a folder that you know the location of and will use for the rest of your surveys. We suggest to create a folder on your Desktop called “Working_Surveys”. Then copy the full filepath of the directory into a text document. For this example:  
      
    “C:\Users\FDC-L\OneDrive\Desktop\Working_Surveys"   
@@ -163,7 +164,10 @@ cp \-r  /opt/GMRTTiling/tiles/cruises/todo/TestCruise/ *SPACE NOT ENTER* /mnt/c/
 
 Check to make sure the correct folder and files have been downloaded to your device. You should see a folder titled “TestCruise” in the directory you listed above and the contents within “TestCruise” should be the following:
 
-	![][image4]
+
+	
+<img width="500" alt="directory image" src="https://github.com/user-attachments/assets/62ca73e2-ec80-44a7-ab10-77adc1dfdd41" />
+
 
 Congratulations\! You have successfully created and exported the tiles for your survey. For visualization in GeoMapApp, refer to the VISUALIZE tab
 
