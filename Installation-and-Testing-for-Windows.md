@@ -119,28 +119,30 @@ You can now close the terminal window or begin the next section under TESTING .
 
 **TESTING:**
 
-These instructions will walk you through testing the GMRTTiling package you downloaded in the previous INSTALLATION tab. Included in this installation is a test survey labeled “TestCruise”. This contains a few GSF files that will be used to make sure the commands and tiling scripts work. Keep in mind that the GMRT\_preproc command listed here will not be the exact command you run for all of your surveys. Instead, please refer to a separate manual for further instructions on the GMRT\_preproc and other commands. 
+These instructions will walk you through testing the GMRTTiling package you downloaded in the previous INSTALLATION section. Included in this installation is a test survey labeled “TestCruise”. This contains a few GSF files that will be used to make sure the commands and tiling scripts work. Keep in mind that the GMRT_preproc command listed here will not be the exact command you run for all of your surveys. Instead, please refer to a separate manual for further instructions on the GMRT_preproc and other commands. 
 
-1. In Fedora type: 
+## 1. In Fedora type: 
 
+``` bash
 pwd
+```
+You should receive the following (but with your username instead of young17):
 
-	You should receive the following (but with your username instead of young06):
+```bash
+/home/young17
+```
 
-	/home/young06
+## 2. To get to the directories and see the subdirectories where you will be working type the following:
 
-2. To get to the directories where you will be working type the following:
+``` bash
+cd ../../opt/GMRTTiling/
+ls
+```
+You should see the following directories:
 
-	cd ../../opt/GMRTTiling/
-
-	Then to display the subdirectories type:  
-	  
-	ls
-
-	You should see the following directories:
-
+``` bash
 bin	tiles	  work
-
+```
 	
 
 | A short description of each of these directories:  bin: contains the necessary commands/scripts that you will be using \- you will NOT  be working in this directory tiles: contains the necessary .xmls for tiling and a subdirectory called “todo”  todo: this is where the tiles you create using GMRT\_preproc will be stored \- you will be copying files later on from this directory  work: this is where you will be spending most of your time. Contains the directories for each of the surveys you will be working on  |
