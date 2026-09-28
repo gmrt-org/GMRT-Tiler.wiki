@@ -7,7 +7,7 @@ These instructions will walk you through installing the GMRTTiling package on th
 #### 1. Open Powershell as an administrator  
 * Press the Windows Key, type “PowerShell”, and click “Run as administrator”
 
-  ![alt](url)
+  ![alt](https://github.com/user-attachments/assets/b9fdc243-f79b-4fa9-810e-8cfdca53cbf8)
 
 2. Install wsl and the Fedora distribution  
 * In Powershell, type:
