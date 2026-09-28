@@ -1,7 +1,5 @@
 # TESTING
 
-**TESTING:**
-
 These instructions will walk you through testing the GMRTTiling package you downloaded in the previous INSTALLATION section following either the MacOS or Windows instructions. Included in these installations is a test survey labeled “TestCruise”. This contains a few GSF files that will be used to make sure the commands and tiling scripts work. Keep in mind that the GMRT_preproc command listed here will not be the exact command you run for all of your surveys. Instead, please refer to a separate manual for further instructions on the GMRT_preproc and other commands. 
 
 ## 1. In Fedora type: 
@@ -28,10 +26,17 @@ bin	tiles	  work
 ```
 	
 
-| A short description of each of these directories:  bin: contains the necessary commands/scripts that you will be using \- you will NOT  be working in this directory tiles: contains the necessary .xmls for tiling and a subdirectory called “todo”  todo: this is where the tiles you create using GMRT\_preproc will be stored \- you will be copying files later on from this directory  work: this is where you will be spending most of your time. Contains the directories for each of the surveys you will be working on  |
-| :---- |
+A short description of each of these directories:  
+> **bin**: contains the necessary commands/scripts that you will be using - you will NOT  be working in this directory 
 
-3. Type the following:  
+> **tiles**: contains the necessary .xmls for tiling and a subdirectory called “todo”  
+
+> **todo**: this is where the tiles you create using GMRT\_preproc will be stored - you will be copying files later on from this directory
+
+> **work**: this is where you will be spending most of your time. Contains the directories for each of the surveys you will be working on  
+
+
+## 3. Type the following:  
      
    cd work  
      
