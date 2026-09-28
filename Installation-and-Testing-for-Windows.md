@@ -27,7 +27,7 @@ This should bring up the Fedora prompt.
   sudo passwd [your username here]
 ```
 
-#### NOTE: ensure this is a password you will remember. You will potentially be prompted for it during the build process.
+**NOTE: ensure this is a password you will remember. You will potentially be prompted for it during the build process.**
 
 
   
