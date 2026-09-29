@@ -10,7 +10,7 @@ These instructions will walk you through loading the tiles for the TestCruise in
 
 3. Click from the toolbar “File” and select “Preferences”
  
-<img width="500" alt="GeoMapApp preferences tab" src="https://github.com/user-attachments/assets/03c0d524-1078-46d2-9a77-941e6738f0cf" />
+<img width="600" alt="GeoMapApp preferences tab" src="https://github.com/user-attachments/assets/03c0d524-1078-46d2-9a77-941e6738f0cf" />
 
 4. This will open a pop up. Originally it will be open to “Map Border”. Select the choice of “GMRT Tiles”   
      
@@ -25,7 +25,7 @@ These instructions will walk you through loading the tiles for the TestCruise in
      
 7. It will show this pop up. Leave it on production. Select “Okay”. 
 
-<img width="900" alt="production pop up" src="https://github.com/user-attachments/assets/18ec0a0e-a936-49d4-a500-d312d46a66e5" />
+<img width="700" alt="production pop up" src="https://github.com/user-attachments/assets/18ec0a0e-a936-49d4-a500-d312d46a66e5" />
 
      
 8. Select “Yes”  
