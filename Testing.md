@@ -9,10 +9,10 @@ In Fedora type:
 ``` bash
 pwd
 ```
-You should receive the following (but with your username instead of young17):
+You should receive the following (without brackets) :
 
 ```bash
-/home/young17
+/home/[your username here]
 ```
 
 To get to the directories and see the subdirectories where you will be working type the following:
@@ -42,24 +42,24 @@ A short description of each of these directories:
 >Type the following:  
   
 ``` bash   
-   cd work     
-   ls  
+cd work     
+ls  
 ```    
    You should see the following directory:  
 
 ```        
-   TestCruise  
+TestCruise  
 ```         
-   This will be your test directory that we will practice commands on.   
+This will be your test directory that we will practice commands on.   
 
 ## 2. Inspect working directory   
 
 >Type the following to get into this directory and then list the contents:
 
 ``` bash
-	cd TestCruise
+cd TestCruise
 
-	ls
+ls
 ```    
 You should see the following directory
 
@@ -75,8 +75,8 @@ ls orig\*
 This will return a list of all the test files you will be working with for example:
 
 ```    
-	orig/0014_20160706_053148_Armstrong.gsf  
-	orig/0015_20160706_060133_Armstrong.gsf
+orig/0014_20160706_053148_Armstrong.gsf  
+orig/0015_20160706_060133_Armstrong.gsf
 ```    
 
 When working with data, you will be running all your commands from within the survey directory
@@ -99,7 +99,7 @@ When working with your own data, the ending TestCruise will be replaced by your 
 >Now to prepare the .gsf files and create the tiles we will use for viewing the survey type the following:
 
 ```bash
-	GMRT_preproc -e TestCruise -f 121 -N >&preproc.log&
+GMRT_preproc -e TestCruise -f 121 -N >&preproc.log&
 ``` 
 
 **For more information on the GMRT_preproc command refer to the manual HERE (to be linked)**
@@ -108,30 +108,30 @@ This process should take less than a minute. Hit enter and you will see somethin
 (The numbers will not be exact):    
 
 ```    	  
-	[1] 789
+[1] 789
 ```    
 Wait a couple of seconds and then hit enter until you see the following: 
 
 ```    
-	[1]+  Done            GMRT_preproc -e TestCruise -f 121 -N >&preproc.log
+[1]+  Done            GMRT_preproc -e TestCruise -f 121 -N >&preproc.log
 ```    
 
 >Type the following:  
 
 ```bash   
-   ls   
+ls   
 ```        
   
 You should see the orig directory and new files produced by the GMRT_preproc command:  
 
 ```    
-   orig   preproc.log   TestCruise.gmrt.log   TestCruise.gmrt.mb   TestCruise.gmrt.mb-1  
+orig   preproc.log   TestCruise.gmrt.log   TestCruise.gmrt.mb   TestCruise.gmrt.mb-1  
 ```    
    
 >Type the following:
 
 ```bash
-	ls orig/*
+ls orig/*
 ```    
 You should see the ancillary files created by the GMRT_preproc command.  
 
@@ -170,38 +170,3 @@ Check to make sure the correct folder and files have been downloaded to your dev
 
 
 Congratulations\! You have successfully created and exported the tiles for your survey. For visualization in GeoMapApp, refer to the VISUALIZE tab
-
-# VISUALIZE
-
-**VISUALIZING IN GeoMapApp:**
-
-These instructions will walk you through loading the tiles for the TestCruise into GeoMapApp. You created and downloaded the tiles for TestCruise in the previous TESTING tab. Loading and visualizing the tiles in GeoMapApp is a necessary step in the processing/quality control workflow of the GMRT Team. 
-
-1. If you do not have GeoMapApp downloaded, follow the download instructions here for your device located on the left hand side of the website under “Download Links”:  
-     
-   [https://www.geomapapp.org/](https://www.geomapapp.org/)
-
-2. Once you have GeoMapApp downloaded, open the application
-
-   
-
-3. Click from the toolbar “File” and select “Preferences”![][image5]  
-     
-4. This will open a pop up. Originally it will be open to “Map Border”. Select the choice of “GMRT Tiles”   
-   ![][image6]  
-     
-5. Select “Load cruise tiles from your computer”  
-     
-6. Navigate to where you downloaded the folder for your survey and click “Choose”. In this example I am using images from a previous   
-     
-   ![][image7]  
-     
-7. It will show this pop up. Leave it on production. Select “Okay”. ![][image8]  
-     
-8. Select “Yes”  
-   ![][image9]  
-     
-9. This will load your survey – See the red bounding box indicating the extent of your test survey  
-   ![][image10]  
-     
-   Congratulations\! You have successfully loaded your survey into GeoMapApp. For further instructions on using GeoMapApp and performing quality control please refer to a separate manual. 
