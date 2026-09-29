@@ -1,6 +1,5 @@
-## VISUALIZING IN GeoMapApp:
 
-These instructions will walk you through loading the tiles for the TestCruise into GeoMapApp. You created and downloaded the tiles for TestCruise in the previous TESTING tab. Loading and visualizing the tiles in GeoMapApp is a necessary step in the processing/quality control workflow of the GMRT Team. These steps can also be followed for loading in personal tiles as well.  
+These instructions will walk you through loading the tiles for the TestCruise into GeoMapApp. You created and downloaded the tiles for TestCruise in the previous testing instructions. Loading and visualizing the tiles in GeoMapApp is a necessary step in the processing/quality control workflow of the GMRT Team. These steps can also be followed for loading in personal tiles as well.  
 
 <ol>
 <li>
