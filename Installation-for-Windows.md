@@ -1,4 +1,3 @@
-# INSTALLATION
 
 These instructions will walk you through installing the GMRTTiling package on the FedoraLinux virtual machine. This is necessary in order to process and visualize bathymetric surveys following the workflow the GMRT Team at the Lamont Doherty Earth Observatory of Columbia University uses.
 
