@@ -109,4 +109,4 @@ That is okay. As long as you see the following pop up on your screen!
 
 ## DONE! 
 
-You can now close the terminal window or begin the next section under Testing the Installation .
+You can now close the terminal window or begin the next section under [Testing the Installation](https://github.com/gmrt-org/GMRT-Tiler/wiki/Testing-the-Installation).
