@@ -168,4 +168,4 @@ Check to make sure the correct folder and files have been downloaded to your dev
 <img width="500" alt="directory image" src="https://github.com/user-attachments/assets/62ca73e2-ec80-44a7-ab10-77adc1dfdd41" />
 
 
-Congratulations\! You have successfully created and exported the tiles for your survey. For visualization in GeoMapApp, refer to the VISUALIZE tab
+Congratulations! You have successfully created and exported the tiles for your survey. For visualization in GeoMapApp, refer to the instructions here [Visualizing Tiles in GeoMapApp](https://github.com/gmrt-org/GMRT-Tiler/wiki/Visualizing-Tiles-in-GeoMapApp).
