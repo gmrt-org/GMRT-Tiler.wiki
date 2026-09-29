@@ -1,4 +1,3 @@
-# TESTING
 
 These instructions will walk you through testing the GMRTTiling package you downloaded in the previous INSTALLATION section following either the MacOS or Windows instructions. Included in these installations is a test survey labeled “TestCruise”. This contains a few GSF files that will be used to make sure the commands and tiling scripts work. Keep in mind that the GMRT_preproc command listed here will not be the exact command you run for all of your surveys. Instead, please refer to a separate manual for further instructions on the GMRT_preproc and other commands. 
 
