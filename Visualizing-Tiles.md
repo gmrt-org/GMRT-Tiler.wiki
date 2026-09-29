@@ -17,10 +17,12 @@ These instructions will walk you through loading the tiles for the TestCruise in
 <img width="600" alt="GeoMapApp preferences tab" src="https://github.com/user-attachments/assets/03c0d524-1078-46d2-9a77-941e6738f0cf" />
 
 <br>
+
 4. This will open a pop up. Originally it will be open to “Map Border”. Select the choice of “GMRT Tiles”   
      
 <img width="600" alt="Pop up" src="https://github.com/user-attachments/assets/db272c89-3412-4d30-b079-09c3f9af71a1" />
-    
+
+ 
 <br>
  
 5. Select “Load cruise tiles from your computer”  
