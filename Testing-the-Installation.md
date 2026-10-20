@@ -69,7 +69,7 @@ orig
 >Type the following to see the contents of orig:
 
 ```    
-ls orig\*
+ls orig/*
 ```    
 This will return a list of all the test files you will be working with for example:
 
