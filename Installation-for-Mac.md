@@ -13,20 +13,18 @@ Once MacPorts is installed, open your terminal (you can search for it in your la
 Run the following commands sequentially in your terminal
 > To download the gmrttiling build script:  
 
-``` powershell  
-curl -fL -o build_gmrttiling_mac.sh \ 
-https://api.marine-geo.org/files/build_gmrttiling_mac.sh
+```bash
+curl -fL -o build_gmrttiling_mac.sh https://api.marine-geo.org/files/build_gmrttiling_mac.sh
 ```
-
 > To make the script executable:  
 
-``` powershell  
+``` bash  
 chmod u+x build_gmrttiling_mac.sh  
 ```   
  
 > To run the GMRTTiling build script: 
 
-``` powershell 
+``` bash 
 ./build_gmrttiling_mac.sh
 ```
 <br><br>
