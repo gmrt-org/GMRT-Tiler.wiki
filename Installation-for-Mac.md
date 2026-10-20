@@ -41,7 +41,7 @@ The install will take a couple minutes to complete. When it is finished your ter
 <img width="700" alt="finished script" src="https://github.com/user-attachments/assets/9ee464af-7306-42b8-988f-9ae93ca2bbb4" />
 
 >Or running the following command
-``` powershell 
+``` bash 
 source ~/.zshrc
 ```
 
