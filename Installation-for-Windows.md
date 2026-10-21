@@ -46,8 +46,7 @@ Ensure you are in your home directory.
 ``` bash
   cd ~
 
-  curl -fL -o build_gmrttiling_fedora.sh \
-  https://api.marine-geo.org/files/build_gmrttiling_fedora.sh
+  curl -fL -o build_gmrttiling_fedora.sh https://api.marine-geo.org/files/build_gmrttiling_fedora.sh
 ```
 
 >Then run:
