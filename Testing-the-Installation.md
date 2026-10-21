@@ -17,7 +17,7 @@ You should receive the following (without brackets) :
 To get to the directories and see the subdirectories where you will be working type the following:
 
 ``` bash
-cd ../../opt/GMRTTiling/
+cd /opt/GMRTTiling/
 ls
 ```
 
