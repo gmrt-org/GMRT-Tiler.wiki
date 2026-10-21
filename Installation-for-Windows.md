@@ -11,18 +11,38 @@ Press the Windows Key, type “PowerShell”, and click “Run as administrator�
 
 ```powershell
 wsl --update
-wsl --install -d FedoraLinux-43
 ```
 
+This will ensure you have the latest version of wsl. It should take some time and run several update. If the script ends quickly saying that –update is an invalid command line option or just returns a list of possible options in lieu of installing anything, you will first need to run:
 
-Create a user name when prompted (This will be for Ubuntu, which we won’t be using)
+```powershell
+wsl --install
+```
+This will do a full installation of wsl. Try running wsl --update again once this is done to verify wsl is up to date.
 
+Next, run the following command to ensure that WSL is enabled in Windows:
+
+```powershell
+(Get-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux).State
+```
+
+If (and only if) this command returns “Disabled” then run:
+
+```powershell
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux -All
+```
+
+When prompted, type "Y" to restart your computer. Once your computer has restarted, run PowerShell as an administrator again. You can start from here once you have a PowerShell terminal open.
+
+```
+wsl --install -d FedoraLinux-43
+```
 
 This should bring up the Fedora prompt. 
 
 >Add a password to your user account with:
 
-``` bash
+```bash
   sudo passwd [your username here]
 ```
 
@@ -34,7 +54,7 @@ This should bring up the Fedora prompt.
 ## 3. Update dnf packages:  
 >In the Fedora prompt, run:
 
-``` bash
+```bash
   sudo dnf upgrade -y
 ```
 
@@ -43,9 +63,13 @@ Ensure you are in your home directory.
 
 >In the Fedora prompt, run:
 
-``` bash
+```bash
   cd ~
+```
 
+This just ensures you are in your home directory. Then run:
+
+```bash
   curl -fL -o build_gmrttiling_fedora.sh https://api.marine-geo.org/files/build_gmrttiling_fedora.sh
 ```
 
@@ -72,7 +96,7 @@ Once this is done running, exit Fedora (click X on upper right hand corner)
 
 >Open Powershell, and run: 
 
-``` powershell
+```powershell
 wsl --shutdown
 ```
 
@@ -91,7 +115,7 @@ Close Powershell and restart your computer
 
 >Run the following in Fedora:
 
-``` bash
+```bash
 xclock
 ```
 You might get this warning:
@@ -100,7 +124,7 @@ You might get this warning:
 Warning: Missing charsets in String to FontSet conversion
 ```
 
-That is okay. As long as you see the following pop up on your screen!  
+That is okay as long as you see something similar to the following pop up on your screen:  
 	  
 <img width="300" alt="clock image" src="https://github.com/user-attachments/assets/1a787414-2dca-4cd4-a946-d73dc12b1d76" />
 
